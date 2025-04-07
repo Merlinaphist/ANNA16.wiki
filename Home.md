@@ -2,8 +2,7 @@ Welcome to the ANNA16 Wiki!
 
 This Wiki is the Dev Log of the updates in ANNA16.
 
-# Version 2.0
-The work is still in progress.
+# Version 2.0 (in progress)
 
 We will re-train ANNA16 with the newest release of [rrnDB ver. 5.9](https://rrndb.umms.med.umich.edu/).
 
