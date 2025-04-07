@@ -4,9 +4,11 @@ This Wiki is the Dev Log of the updates in ANNA16.
 
 # Version 2.0 (in progress)
 
-We will re-train ANNA16 with the newest release of [rrnDB ver. 5.9](https://rrndb.umms.med.umich.edu/).
++ We will re-train ANNA16 with the newest release of [rrnDB ver. 5.9](https://rrndb.umms.med.umich.edu/).
 
-We are considering transferring pre-trained genomic language models to ANNA16.
++ We are considering transferring pre-trained genomic language models to ANNA16.
+
+  - If so, we may shift the machine learning libraries to `pytorch` and a more recent release of `scikit-learn` for compatibility.
 
 # Version 1.1
 1. Change the primer sequence of `1492R` to the more common format: `TAC GGY TAC CTT GTT ACG ACT T` (one additional `T` at the end). Re-train the model weights for trimmed full-length and V7-V9.
