@@ -15,8 +15,8 @@ This Wiki is the Dev Log of the updates in ANNA16.
 
 
 + We substitute some libraries for optimizing runtime and CUDA compatibility, including:
-    - `conda` to `micromamba`
-    - `tensorflow` to `pytorch` for MLP
+    - `conda` to [micromamba](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html)
+    - `tensorflow` to [pytorch](https://pytorch.org/) for MLP
     - `scikit-learn` to [cuml](https://github.com/rapidsai/cuml) for PCA, SVM, and Ridge
 
 ## Current Performance
