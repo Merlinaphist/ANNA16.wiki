@@ -14,7 +14,8 @@ This Wiki is the Dev Log of the updates in ANNA16.
 | Size   | 79447       | 40963 | 53142 | 24252 | 17597 | 19325 | 22717 | 28917 |
 
 
-+ We changed the packages for implementing the algorithms for optimizing runtime and CUDA compatibility, including:
++ We substitute some libraries for optimizing runtime and CUDA compatibility, including:
+    - `conda` to `micromamba`
     - `tensorflow` to `pytorch` for MLP
     - `scikit-learn` to [cuml](https://github.com/rapidsai/cuml) for PCA, SVM, and Ridge
 
