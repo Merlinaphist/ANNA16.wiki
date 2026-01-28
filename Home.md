@@ -4,7 +4,7 @@ This Wiki hosts the Dev Log for ANNA16 updates.
 
 # Version 2.0 (Jan 2026)
 + We re-trained ANNA16 with the newest release of [rrnDB ver. 5.10](https://rrndb.umms.med.umich.edu/).
-    - Rather than sample one sequence per genome, we keep all unique copies to expand the data diversity.
+    - Rather than sampling one sequence per genome, we keep all unique copies to expand the data diversity.
     - Current data size per region is as follows:
 
 
