@@ -1,6 +1,8 @@
 Welcome to the ANNA16 Wiki!
 
-This Wiki is the Dev Log of the updates in ANNA16.
+This Wiki hosts the Dev Log for updates in ANNA16.
+
+***
 
 # Version 2.0
 ## Jan 2026 Updates
@@ -14,7 +16,7 @@ This Wiki is the Dev Log of the updates in ANNA16.
 | Size   | 79447       | 40963 | 53142 | 24252 | 17597 | 19325 | 22717 | 28917 |
 
 
-+ We substitute some libraries for optimizing runtime and CUDA compatibility, including:
++ We substituted some libraries for optimizing runtime and CUDA compatibility, including:
     - `conda` to [micromamba](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html)
     - `tensorflow` to [pytorch](https://pytorch.org/) for MLP
     - `scikit-learn` to [cuml](https://github.com/rapidsai/cuml) for PCA, SVM, and Ridge
@@ -24,12 +26,14 @@ This Wiki is the Dev Log of the updates in ANNA16.
 
 + Baseline model `MMseqs2-kNN` used [MMseqs2](https://github.com/soedinglab/MMseqs2) to retrieve 5 closest relatives for each query sequence from the reference and return the mean.
 + The data were split in two ways:
-    1. random splitting by [scikit-learn KFold](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.KFold.html)
+    1. randomly split by [scikit-learn KFold](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.KFold.html)
     2. clustered by [MMseqs2](https://github.com/soedinglab/MMseqs2) at 70% similarity and split by [scikit-learn GroupKFold](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GroupKFold.html)
+
+***
 
 # Version 1.1
 ## Apr 2025 Updates
 1. Change the primer sequence of `1492R` to the more common format: `TAC GGY TAC CTT GTT ACG ACT T` (one additional `T` at the end). Re-train the model weights for trimmed full-length and V7-V9.
 2. Add `extract_regions.sh` for sequence preprocessing. This script extracts the 16S rRNA full-length or subregions from the input FASTA file and unifies the sequence orientation.
-3. Update `tensorflow` version requirements to `2.17.0` to accommodate the development of new GPUs and CUDA framework.
+3. Update `tensorflow` version requirements to `2.17.0` to accommodate the development of new GPUs and the CUDA framework.
 4. `anna16` is now a Python package that can be imported
