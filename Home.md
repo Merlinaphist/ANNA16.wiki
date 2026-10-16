@@ -5,6 +5,7 @@ This Wiki hosts the Dev Log for ANNA16 updates.
 # Version 2.0
 ## Oct 2026
 + Fixed a bug that `U` cannot be recognized.
++ Retrained models with an early stopping criterion. Led to improved performance when cross-validation is split by similarity.
 
 ## Jan 2026
 + We re-trained ANNA16 with the newest release of [rrnDB ver. 5.10](https://rrndb.umms.med.umich.edu/).
