@@ -2,7 +2,11 @@ Welcome to the ANNA16 Wiki!
 
 This Wiki hosts the Dev Log for ANNA16 updates.
 
-# Version 2.0 (Jan 2026)
+# Version 2.0
+## Oct 2026
++ Fixed a bug that `U` cannot be recognized.
+
+## Jan 2026
 + We re-trained ANNA16 with the newest release of [rrnDB ver. 5.10](https://rrndb.umms.med.umich.edu/).
     - Rather than sampling one sequence per genome, we keep all unique copies to expand the data diversity.
     - Current data size per region is as follows:
